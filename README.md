@@ -1,5 +1,7 @@
 ## E aí, tudo bem? Eu sou o Davi Pereira
 
+![Banner](img/meu_banner.png)
+
 Graduando em Análise e Desenvolvimento de Sistemas na Universidade Cidade de São Paulo (UNICID), com foco em desenvolvimento Back-end e interesse em DevOps.
 
 Atualmente, estou desenvolvendo meus conhecimentos em programação, com estudos em C, lógica e pensamento computacional, modelagem de dados e bancos de dados relacionais.
